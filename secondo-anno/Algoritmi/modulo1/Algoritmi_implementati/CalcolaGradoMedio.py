@@ -44,6 +44,9 @@ def SommaGradi(r):
 
     return nodo_di_r+des+sin
 
+
+
+
 def ContaNodi(r): 
     
     if r == None: 
@@ -53,6 +56,8 @@ def ContaNodi(r):
     sin = ContaNodi(r.sinistro)
 
     return 1+des+sin
+
+
 
 def ContaNodiInterni(r): 
 
