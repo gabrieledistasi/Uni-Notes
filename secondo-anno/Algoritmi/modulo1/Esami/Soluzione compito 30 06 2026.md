@@ -116,6 +116,66 @@ Userei Dijkstra, calcolando le distanze verso s e non partendo da s.
 Complessità: 
 $$O((n+m)logn)$$
 
+# Esercizio 2
+Sia T un albero binario radicato con n nodi. Ogni nodo v contiene un valore $\alpha(v)$. 
+Un nodo è definito leggero se $\alpha(v)$ è minore o uguale alla sua profondità. Progettare un algoritmo di complessità $O(n)$ che restituisce il numero di nodi leggeri di T. Si assuma che T è mantenuto con una struttura dati collegata, fatta di record e puntatori, e che il record di un nodo v contenga i seguenti campi: il puntatore al figlio sinistro, quello al figlio destro e un campo $a(v)$. Si fornisca lo pseudocodice dettagliato dell'algoritmo. 
+
+## Svolgimento 
+Scegliamo di utilizzare una DFS perché dobbiamo visitare tutti i nodi dell'albero e, per ciascuno, verificare una condizione che dipende dalla sua profondità. 
+Con la DFS riusciamo a visitare tutti i nodi dell'albero una sola volta, inoltre, con una DFS ricorsiva possiamo passare la profondità come parametro. Quando scendiamo da un nodo figlio aumentiamo la profondità di 1. Una volta raggiunto un nodo controlliamo se effettivamente $\alpha(v) \leq profondità(v)$, se vero incrementiamo il contatore. 
 
 
+```
+ContaLeggeri(v, profondità):
+	sia A un albero binario radicato
+	contatore = 0
+	if(v!=null) then
+		visita il nodo v
+		if A[v] <= profondità:
+			contatore = 1
+		
+		contatore += ContaLeggeri(sin(v), profondità+1)
+		contatore += ContaLeggeri(des(v), profondità+1)
+	
+	return contatore
+	
+	 
+```
 
+### Analisi della complessità
+
+**Tempo:** $O(n)$ perché ogni nodo viene visitato esattamente una volta e per ciascuno eseguiamo operazioni in tempo costante.
+**Spazio ausiliario:** $O(h)$ dove h è l'altezza dell'albero, dovuto allo stack delle chiamate ricorsive. 
+
+
+# Esercizio 3 
+Negativo è un gioco che si gioca su un grafo G non orientato e non pesato di n nodi ed m archi, in cui ogni nodo ha uno dei seguenti colori: bianco (B), nero (N), o grigio (G). Sul nodo s del grafo c’è una pedina di colore bianco e il vostro obiettivo è spostarla attraverso una sequenza di mosse nel nodo t. Una regola generale del gioco è che se la pedina finisce su un nodo nero avete perso. Per risolvere il gioco avete a disposizione due tipi di mosse: 
+• spostamento: potete spostare la pedina da nodo corrente in cui si trova in un qualsiasi nodo adiacente (meglio se tale nodo non sia nero, o avete perso!). 
+• negativo:  è una mossa speciale che cambia il colore dei nodi del grafo: i nodi bianchi diventano neri e quelli neri diventano bianchi (mentre i nodi grigi restano grigi). Progettate un algoritmo efficiente che calcoli il numero minimo di mosse per risolvere il gioco o dica correttamente che non è possibile risolverlo.
+
+
+```
+negativo(G):
+  for v in G:
+               genera stati(v, p) e (v, p')
+               if pedina si trova su casa grigia: 
+                        collega (v, 0) a (v, 1)
+               per ogni arco (u,v) di G:     
+                                     per p = 0, 1:         
+                                            if Sicuro(u,p) AND Sicuro(v,p):             
+                                                                  collega (u,p) a (v,p)
+
+  VisitaBFS(stato(s, 0)) 
+  if stato iniziale casella obiettivo == (t, 0) then stato obiettivo (t, 0)
+  if stato iniziale casella obiettivo == (t, 1) then stato obiettivo (t, 1)
+  if stato iniziale casella obiettivo == grigio then stato obiettivo (t, 0) or (t, 1)
+  return min((t, 0), (t,1))		
+```
+
+## Complessità
+- $2n$ stati 
+- al massimo $2m+g$ archi
+- costruzione $O(m+n)$
+- BFS: $O(n+m)$
+Complessità totale: 
+$$O(n+m)$$
