@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Grafi e visite di grafi.md",
+                "file": "Strutture dati elementari.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Grafi e visite di grafi"
+              "title": "Strutture dati elementari"
             }
           },
           {
@@ -27,16 +30,18 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Usi (meno scontati) della visita DFS.md",
+                "file": "Il problema del dizionario.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Usi (meno scontati) della visita DFS"
+              "title": "Il problema del dizionario"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,24 +208,24 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "271afba9b33cbba2",
+  "active": "059e9a781f408367",
   "lastOpenFiles": [
-    "images/Pasted image 20261120124904.png",
+    "Il problema del dizionario.md",
+    "Ricorsione ed equazioni di ricorrenza.md",
+    "Problema della coda con priorità.md",
     "Grafi e visite di grafi.md",
+    "Introduzione.md",
+    "Algoritmi di ordinamento.md",
+    "Criteri di costi.md",
+    "Dijkstra.md",
+    "Upper&Lower-Bound.md",
+    "Strutture dati elementari.md",
     "Usi (meno scontati) della visita DFS.md",
     "Visite di grafi.md",
-    "Dijkstra.md",
-    "Criteri di costi.md",
-    "Algoritmi di ordinamento.md",
+    "images/Pasted image 20261120124904.png",
     "images/Pasted image 20261113113732.png",
-    "Strutture dati elementari.md",
-    "Ricorsione ed equazioni di ricorrenza.md",
-    "Introduzione.md",
-    "Il problema del dizionario.md",
-    "Problema della coda con priorità.md",
     "images/Pasted image 20261103124051.png",
     "Strutture dati elementari].md",
-    "Upper&Lower-Bound.md",
     "download.svg",
     "images/download 1 3.svg",
     "images/download 3.svg",
@@ -228,7 +233,6 @@
     "images/download 1 2.svg",
     "images/download 4.svg",
     "images/download 2.svg",
-    "images/download 1 1.svg",
     "images"
   ]
 }
