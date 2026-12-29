@@ -59,7 +59,7 @@ Confrontiamo:
 $$\lim_{n \to \infty} \frac{n^{\frac{1}{3}}}{n^{\frac{1}{2}}} \to 0$$
 
 Siamo nel terzo caso del teorema master, dobbiamo verificare che: 
-$$af(n/b)\leq c(f(n)$$
+$$af(n/b)\leq c(f(n))$$
 $$3\sqrt{\frac{n}{27}} \leq 9\sqrt n$$
 Dividiamo entrambi i membri per $3\sqrt n$ e otteniamo
 $$\frac{3}{\sqrt 3} \leq c$$
